@@ -1,0 +1,119 @@
+* {
+  color: white;
+  padding: 0;
+  margin: 0;
+  font-family: "Inter";
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url(assets/fonts/Inter-VariableFont_slnt\,wght.ttf) format("truetype");
+  font-weight: 100 900;
+}
+
+body {
+  background-color: black;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+}
+
+main {
+  background-color: hsl(0, 0%, 12%);
+  width: 300px;
+  height: auto;
+  border-radius: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+img {
+  width: 90px;
+  border-radius: 45px;
+  margin-top: 40px;
+}
+article {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.intro {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h2 {
+  margin-top: 20px;
+  font-weight: 500;
+}
+
+.address {
+  font-size: 13px;
+  color: hsl(75, 94%, 57%);
+  margin-top: 10px;
+}
+
+.profession {
+  font-size: 13px;
+  margin-top: 20px;
+  color: hsl(0, 0%, 84%);
+}
+
+.buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 18px;
+}
+
+button {
+  width: 250px;
+  height: 40px;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  background-color: hsl(0, 0%, 20%);
+  margin-bottom: 15px;
+  cursor: pointer;
+  transition: color 0.3s, background-color 0.3s;
+}
+
+button:hover {
+  background-color: hsl(75, 94%, 57%);
+  color: hsl(0, 0%, 8%);
+}
+
+.attribution {
+  margin-top: 30px;
+}
+
+
+@media (max-width:600px) {
+  body {
+    padding: 5px;
+    justify-content: start;
+  }
+  main {
+    margin-top: 5px;
+  }
+  h2 {
+    font-size: 20px;
+  }
+  .address, .profession {
+    font-size: 11px;
+  }
+  button {
+    font-size: 12px;
+    font-weight: 600;
+  }
+
+}
+
+
+
+
